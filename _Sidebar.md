@@ -1,7 +1,7 @@
 ### General Information
 
 * [[Home]]
-* [[Installation and Use]]
+* [[Installation]]
 
 ### Script Help Pages
 
