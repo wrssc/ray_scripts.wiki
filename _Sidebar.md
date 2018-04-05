@@ -4,6 +4,7 @@
 * [[Dependencies]]
 * [[Installation]]
 * [[Script Logs]]
+* [[Troubleshooting]]
 
 ### Script Help Pages
 
