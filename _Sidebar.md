@@ -3,6 +3,8 @@
 * [[Home]]
 * [[Dependencies]]
 * [[Installation]]
+  * [[On Demand Setup]]
+  * [[Local Repository Setup]]
 * [[Script Logs]]
 * [[Troubleshooting]]
 
