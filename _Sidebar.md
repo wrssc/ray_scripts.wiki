@@ -11,4 +11,4 @@
 ### Script Help Pages
 
 * [[Create Reference CT]]
-* [[Import & Re-calculate Plans]]
+* [[Import and Re-calculate Plan Dose]]
