@@ -11,4 +11,4 @@
 ### Script Help Pages
 
 * [[Create Reference CT]]
-* [[Import and Re-calculate Plan]]
+* [[Import & Re-calculate Plans]]
