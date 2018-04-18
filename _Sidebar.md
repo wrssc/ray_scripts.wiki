@@ -7,7 +7,7 @@
   * [[Local Repository Setup]]
 * [[Script Logs]]
 * [[Troubleshooting]]
-* [License](../../blob/master/LICENSE)
+* [License](../../ray_scripts/blob/master/LICENSE)
 
 ### Script Documentation
 
