@@ -8,7 +8,7 @@
 * [[Script Logs]]
 * [[Troubleshooting]]
 
-### Script Help Pages
+### Script Documentation
 
 * [[Create Reference CT]]
 * [[Import and Recalc Plan Dose]]
