@@ -7,6 +7,7 @@
   * [[Local Repository Setup]]
 * [[Script Logs]]
 * [[Troubleshooting]]
+* [License](../../blob/master/LICENSE)
 
 ### Script Documentation
 
