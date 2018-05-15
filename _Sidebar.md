@@ -5,6 +5,7 @@
 * [[Installation]]
   * [[On Demand Setup]]
   * [[Local Repository Setup]]
+* [[Protocol XMLs]]
 * [[Script Logs]]
 * [[Troubleshooting]]
 * [License](../../ray_scripts/blob/master/LICENSE)
